@@ -167,19 +167,19 @@ export default function HagraphLandingPage() {
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           <img
-            src="https://images.unsplash.com/photo-1545239351-1141bd82e8a6?q=80&w=1200&auto=format&fit=crop"
+            src="public/foto/lebaran1.jpg"
             alt="Portfolio 1"
             className="rounded-3xl object-cover h-80 w-full border border-yellow-500/20"
           />
 
           <img
-            src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1200&auto=format&fit=crop"
+            src="public/foto/penyintas aceh1.jpg"
             alt="Portfolio 2"
             className="rounded-3xl object-cover h-80 w-full border border-yellow-500/20"
           />
 
           <img
-            src="https://images.unsplash.com/photo-1496171367470-9ed9a91ea931?q=80&w=1200&auto=format&fit=crop"
+            src="public/foto/puasa syawal2.jpg"
             alt="Portfolio 3"
             className="rounded-3xl object-cover h-80 w-full border border-yellow-500/20"
           />
