@@ -22,18 +22,17 @@ export default function HagraphLandingPage() {
       <section className="max-w-7xl mx-auto px-6 py-24 grid md:grid-cols-2 gap-12 items-center">
         <div>
           <p className="uppercase tracking-[0.3em] text-yellow-500 text-sm mb-4">
-            Creative Design & Video Service
+            Jasa Desain & Video Kreatif
           </p>
 
           <h2 className="text-5xl md:text-7xl font-bold leading-tight mb-6">
-            Modern Creative
+            Solusi yang
             <span className="text-yellow-500"> Visual </span>
-            Solutions
+            Modern Kreatif
           </h2>
 
           <p className="text-gray-300 text-lg leading-relaxed mb-8 max-w-xl">
-            Hagraph provides modern design and cinematic video services for brands,
-            businesses, products, and social media content with a clean minimalist style.
+            Hagraph menyediakan jasa desain modern dan video cinematic untuk brand, bisnis, produk, serta kebutuhan konten media sosial dengan tampilan minimalis dan profesional.
           </p>
 
           <div className="flex flex-wrap gap-4">
@@ -42,14 +41,14 @@ export default function HagraphLandingPage() {
               target="_blank"
               className="bg-yellow-500 text-black px-7 py-4 rounded-2xl font-semibold hover:scale-105 transition-all duration-300"
             >
-              Order Now
+              Order Sekarang!
             </a>
 
             <a
               href="#services"
               className="border border-yellow-500 text-yellow-500 px-7 py-4 rounded-2xl font-semibold hover:bg-yellow-500 hover:text-black transition-all duration-300"
             >
-              View Services
+              Lihat Layanan
             </a>
           </div>
         </div>
@@ -96,8 +95,8 @@ export default function HagraphLandingPage() {
               </h4>
 
               <p className="text-gray-300 leading-relaxed mb-6">
-                Social media design, branding, posters, banners, thumbnails, product visuals,
-                and modern promotional content.
+                Sosial media desain, branding, posters, banners, thumbnails, product visuals,
+                and konten promosi yang modern.
               </p>
 
               <ul className="space-y-3 text-gray-200 mb-8">
@@ -112,7 +111,7 @@ export default function HagraphLandingPage() {
                 target="_blank"
                 className="inline-block bg-yellow-500 text-black px-6 py-3 rounded-2xl font-semibold hover:scale-105 transition-all duration-300"
               >
-                Order Design
+                Order Desain
               </a>
             </div>
           </div>
@@ -162,7 +161,7 @@ export default function HagraphLandingPage() {
           </p>
 
           <h3 className="text-4xl md:text-5xl font-bold">
-            Replace With Your Own Assets
+            public/foto/lebaran1.jpg
           </h3>
         </div>
 
@@ -187,7 +186,7 @@ export default function HagraphLandingPage() {
         </div>
 
         <p className="text-center text-gray-400 mt-8 text-sm">
-          You can freely replace all images/videos with your own portfolio assets.
+          public/foto/penyintas aceh1.jpg
         </p>
       </section>
 
@@ -203,8 +202,7 @@ export default function HagraphLandingPage() {
           </h3>
 
           <p className="text-gray-300 text-lg mb-10 max-w-2xl mx-auto">
-            Ready to create modern visuals for your business or personal brand?
-            Contact Hagraph now.
+            Siap untuk meningkatkan visual brand Anda? Hubungi kami sekarang untuk konsultasi gratis dan lihat bagaimana Hagraph dapat membantu bisnis Anda bersinar dengan desain dan video yang menakjubkan.
           </p>
 
           <a
