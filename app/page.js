@@ -26,7 +26,7 @@ export default function HagraphLandingPage() {
           </p>
 
           <h2 className="text-5xl md:text-7xl font-bold leading-tight mb-6">
-            Solusi yang
+            Solusi
             <span className="text-yellow-500"> Visual </span>
             Modern Kreatif
           </h2>
@@ -161,7 +161,7 @@ export default function HagraphLandingPage() {
           </p>
 
           <h3 className="text-4xl md:text-5xl font-bold">
-            public/foto/lebaran1.jpg
+            Portfolio Kami
           </h3>
         </div>
 
@@ -186,7 +186,7 @@ export default function HagraphLandingPage() {
         </div>
 
         <p className="text-center text-gray-400 mt-8 text-sm">
-          public/foto/penyintas aceh1.jpg
+          *Portofolio di atas adalah contoh hasil kerja kami
         </p>
       </section>
 
@@ -198,7 +198,7 @@ export default function HagraphLandingPage() {
           </p>
 
           <h3 className="text-4xl md:text-6xl font-bold mb-6">
-            Let’s Build Something Amazing
+            Ayo Tingkatkan Visual Brand Anda!
           </h3>
 
           <p className="text-gray-300 text-lg mb-10 max-w-2xl mx-auto">
